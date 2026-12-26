@@ -1,0 +1,35 @@
+[config]
+deadzone_triggers = 3000
+[controls]
+# Kero Blaster: el ELF no lee mando SDL, solo teclado (scancodes).
+# Defecto del juego: flechas mover/apuntar, Z salto, X disparo,
+# A/S cambiar arma, Esc pausa. Nombres gptokeyb por posicion Xbox:
+# a=abajo(etiqueta B), b=derecha(A), x=izquierda(Y), y=arriba(X).
+exclusive = false
+up = up
+down = down
+left = left
+right = right
+a = z
+b = x
+x = x
+y = s
+l1 = a
+r1 = s
+l2 = a
+r2 = s
+l3 = esc
+r3 = z
+# v2.3: back SIN tecla. El combo Select+Start lo detecta gptokeyb por
+# boton; mapear back a Esc abria pausa y dejaba controles pillados.
+back = ""
+start = esc
+guide = ""
+left_analog_up = up
+left_analog_down = down
+left_analog_left = left
+left_analog_right = right
+right_analog_up = ""
+right_analog_down = ""
+right_analog_left = ""
+right_analog_right = ""

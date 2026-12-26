@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./KeroBlaster.sh</path>
+    <name>Kero Blaster</name>
+    <desc>Plataformas de acción de Pixel, creador de Cave Story, en español. BYOF con tu copia de Steam (depot macOS 292502, rsc_k completo). v2.4: controles y sonido probados en v2.2 RG40XX H/Knulli, imagen entera sin recorte, Select+Start desactivado por defecto; se sale por el menú in-game (Start → menú → salir).</desc>
+    <releasedate>20140511T000000</releasedate>
+    <developer>Pixel</developer>
+    <publisher>Playism</publisher>
+    <genre>Platformer</genre>
+    <players>1</players>
+    <image>./keroblaster/cover.png</image>
+  </game>
+</gameList>

@@ -1,0 +1,36 @@
+{
+    "attr": {
+        "arch": [
+            "aarch64"
+        ],
+        "desc": "Kero Blaster v2.4 BYOF (26-12-2026). Plataformas de acción de Pixel, creador de Cave Story, en español con tu copia de Steam. ELF Linux x86_64 escondido en el depot macOS 292502, box64+WestonPack. Probado en RG40XX H/Knulli: controles y sonido confirmados en v2.2, imagen entera sin recorte. Select+Start desactivado por defecto (desactivaba los controles); se sale por el menú in-game (Start → menú → salir). Requiere rsc_k macOS completo. ROCKNIX sin probar.",
+        "genres": [
+            "platformer",
+            "action"
+        ],
+        "image": {
+            "covers": [
+                "cover.png"
+            ],
+            "screenshot": "screenshot.png",
+            "thumbnail": null,
+            "video": null
+        },
+        "inst": "BYOF: en consola Steam download_depot 292500 292502. Copia KeroBlaster y libsteam_api.so de la raíz de depot_292502 y la carpeta rsc_k completa de KeroBlaster.app/Contents/Resources a ports/keroblaster/gamedata/. No uses solo el rsc_k de Windows.",
+        "porter": [
+            "Smok"
+        ],
+        "reqs": [],
+        "rtr": true,
+        "runtime": null,
+        "title": "Kero Blaster",
+        "exp": false
+    },
+    "items": [
+        "KeroBlaster.sh",
+        "keroblaster"
+    ],
+    "items_opt": null,
+    "name": "keroblaster-v2.4-menu.zip",
+    "version": 4
+}
